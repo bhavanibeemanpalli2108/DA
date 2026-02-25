@@ -1,0 +1,45 @@
+Total rows: 113
+Total columns: 22
+Numeric columns: 15
+Categorical columns: 7
+
+Columns with missing values (percent):
+
+Numeric Column Summary (first 5 columns by variance):
+release_year → min: 2013, max: 2025, mean: 2022.20, median: 2023.00, std: 2.08
+years_since_release → min: 0, max: 12, mean: 2.80, median: 2.00, std: 2.08
+modality_count → min: 0, max: 1, mean: 0.51, median: 1.00, std: 0.50
+open_source → min: 0, max: 1, mean: 0.37, median: 0.00, std: 0.49
+mod_multimodal → min: 0, max: 1, mean: 0.18, median: 0.00, std: 0.38
+
+Top Categories in Categorical Columns (first 5 columns by unique values):
+tool_name: {'AWS Bedrock': 1, 'Adobe Firefly': 1, 'Adobe Photoshop Generative Fill': 1, 'Amazon Q Developer': 1, 'Anthropic Tool Use': 1}
+website: {'https://platform.openai.com': 4, 'https://mistral.ai': 3, 'https://ai.meta.com/llama/': 2, 'https://x.ai': 2, 'https://ai.meta.com': 2}
+source_domain: {'github.com': 7, 'platform.openai.com': 5, 'ai.meta.com': 4, 'adobe.com': 3, 'huggingface.co': 3}
+company: {'OpenAI': 9, 'Meta': 5, 'Mistral AI': 4, 'Hugging Face': 4, 'Adobe': 3}
+category_canonical: {'LLMs & Chat Assistants': 32, 'Other': 27, 'Video Gen & Editing': 13, 'Image Gen & Editing': 12, 'Audio/Music/TTS': 6}
+
+Correlation Matrix (numeric columns):
+                     open_source  api_available  release_year  years_since_release  mod_text  mod_image  mod_video  mod_audio  mod_code  mod_design  mod_infra  mod_productivity  mod_safety  mod_multimodal  modality_count
+open_source             1.000000       0.100460      0.065775            -0.065775  0.214718  -0.011313  -0.212298  -0.066897  0.045932   -0.127016   0.115582         -0.175173    0.149968        0.075156       -0.057064
+api_available           0.100460       1.000000     -0.071889             0.071889  0.039106  -0.390120  -0.088513   0.089049  0.106462    0.039106  -0.004772          0.073784    0.045363        0.109814       -0.151634
+release_year            0.065775      -0.071889      1.000000            -1.000000  0.063403   0.066687   0.072709  -0.334696  0.012920   -0.175414  -0.112648         -0.045591    0.073546        0.323340       -0.109288
+years_since_release    -0.065775       0.071889     -1.000000             1.000000 -0.063403  -0.066687  -0.072709   0.334696 -0.012920    0.175414   0.112648          0.045591   -0.073546       -0.323340        0.109288
+mod_text                0.214718       0.039106      0.063403            -0.063403  1.000000  -0.062103  -0.045584  -0.062103 -0.074247   -0.027273  -0.071885         -0.051457   -0.031636       -0.076584        0.160817
+mod_image              -0.011313      -0.390120      0.066687            -0.066687 -0.062103   1.000000  -0.103800  -0.141414 -0.169067   -0.062103  -0.163690         -0.117173   -0.072038       -0.174389        0.366196
+mod_video              -0.212298      -0.088513      0.072709            -0.072709 -0.045584  -0.103800   1.000000  -0.103800 -0.124098   -0.045584  -0.120150         -0.086007   -0.052877       -0.128004        0.268793
+mod_audio              -0.066897       0.089049     -0.334696             0.334696 -0.062103  -0.141414  -0.103800   1.000000 -0.169067   -0.062103  -0.163690         -0.117173   -0.072038       -0.174389        0.366196
+mod_code                0.045932       0.106462      0.012920            -0.012920 -0.074247  -0.169067  -0.124098  -0.169067  1.000000   -0.074247  -0.195698         -0.140086   -0.086125       -0.208491        0.437805
+mod_design             -0.127016       0.039106     -0.175414             0.175414 -0.027273  -0.062103  -0.045584  -0.062103 -0.074247    1.000000  -0.071885         -0.051457   -0.031636       -0.076584       -0.169589
+mod_infra               0.115582      -0.004772     -0.112648             0.112648 -0.071885  -0.163690  -0.120150  -0.163690 -0.195698   -0.071885   1.000000         -0.135630   -0.083386       -0.201859       -0.447000
+mod_productivity       -0.175173       0.073784     -0.045591             0.045591 -0.051457  -0.117173  -0.086007  -0.117173 -0.140086   -0.051457  -0.135630          1.000000   -0.059690       -0.144496       -0.319974
+mod_safety              0.149968       0.045363      0.073546            -0.073546 -0.031636  -0.072038  -0.052877  -0.072038 -0.086125   -0.031636  -0.083386         -0.059690    1.000000       -0.088836       -0.196720
+mod_multimodal          0.075156       0.109814      0.323340            -0.323340 -0.076584  -0.174389  -0.128004  -0.174389 -0.208491   -0.076584  -0.201859         -0.144496   -0.088836        1.000000       -0.476218
+modality_count         -0.057064      -0.151634     -0.109288             0.109288  0.160817   0.366196   0.268793   0.366196  0.437805   -0.169589  -0.447000         -0.319974   -0.196720       -0.476218        1.000000
+
+Outlier Counts (IQR method) per Numeric Column (first 5 numeric columns by variance):
+release_year: 20
+years_since_release: 20
+modality_count: 0
+open_source: 0
+mod_multimodal: 20

@@ -1,0 +1,14 @@
+===== Dataset Insights =====
+Total rows: 20000
+Total columns: 58
+Numeric columns: 39
+Categorical columns: 15
+
+Columns with missing values (percent):
+
+Outlier Counts (IQR method) for top numeric columns:
+
+Outlier Counts (IQR method) for top numeric columns:
+Burns Calories (per 30 min)_bc: 0
+cal_balance: 232
+sodium_mg: 0

@@ -1,0 +1,45 @@
+===== Dataset Insights =====
+Total rows: 683
+Total columns: 36
+Numeric columns: 0
+Categorical columns: 36
+
+Columns with missing values (percent):
+lodging: 17.72%
+seed-tmt: 17.72%
+severity: 17.72%
+hail: 17.72%
+germination: 16.40%
+leaf-mild: 15.81%
+shriveling: 15.52%
+fruiting-bodies: 15.52%
+fruit-spots: 15.52%
+seed-discolor: 15.52%
+leaf-shread: 14.64%
+seed: 13.47%
+mold-growth: 13.47%
+seed-size: 13.47%
+fruit-pods: 12.30%
+leafspots-halo: 12.30%
+leafspots-marg: 12.30%
+leaf-malf: 12.30%
+leafspot-size: 12.30%
+precip: 5.56%
+canker-lesion: 5.56%
+int-discolor: 5.56%
+mycelium: 5.56%
+sclerotia: 5.56%
+stem-cankers: 5.56%
+external-decay: 5.56%
+plant-stand: 5.27%
+roots: 4.54%
+temp: 4.39%
+stem: 2.34%
+plant-growth: 2.34%
+crop-hist: 2.34%
+date: 0.15%
+area-damaged: 0.15%
+
+Outlier Counts (IQR method) for top numeric columns:
+
+Outlier Counts (IQR method) for top numeric columns:

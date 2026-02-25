@@ -1,0 +1,15 @@
+===== Dataset Insights =====
+Total rows: 374
+Total columns: 17
+Numeric columns: 8
+Categorical columns: 5
+
+Columns with missing values (percent):
+Sleep Disorder: 58.56%
+
+Outlier Counts (IQR method) for top numeric columns:
+
+Outlier Counts (IQR method) for top numeric columns:
+Daily Steps: 0
+Person ID: 0
+Physical Activity Level: 0
